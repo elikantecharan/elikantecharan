@@ -1,38 +1,41 @@
-# Hi there, I'm Elikante Charan! 👋
+# Hi there, I'm Elikante Charan ðŸ‘‹
 
-[![Portfolio Website](https://img.shields.io/badge/🌐_Portfolio-elikantecharan.github.io-E50914?style=for-the-badge)](https://elikantecharan.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Elikante_Charan-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/elikantecharan)
-[![Email](https://img.shields.io/badge/Email-elikantecharan%40gmail.com-EA4335?style=for-the-badge&logo=gmail)](mailto:elikantecharan@gmail.com)
-
-### 👨‍💻 About Me
-- 🎓 **Education**: Computer Science Engineering Student @ **JB Institute of Engineering and Technology, Hyderabad** (2022 - 2026)
-- 🧠 **Focus**: Artificial Intelligence, Machine Learning, Data Analytics & Full-Stack Web Development
-- 🔭 **Current Work**: Training Deep Learning LSTM time-series models and building intelligent web applications
-- 💼 **Seeking**: Entry-level roles as an **AI/ML Engineer**, **Software Engineer**, or **Data Analyst**
+[![Portfolio Badge](https://img.shields.io/badge/ðŸŒ_Cinematic_Portfolio-00F3FF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://elikantecharan.github.io/cinematic-portfolio/)
+[![Netflix Portfolio Badge](https://img.shields.io/badge/ðŸŽ¬_Netflix_Portfolio-E50914?style=for-the-badge&logo=netflix&logoColor=white)](https://elikantecharan.github.io/portfolio/)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/elikantecharan)
 
 ---
 
-### 🚀 Featured Projects
-
-| Project Name | Tech Stack | Live Demo / Repo |
-| :--- | :--- | :--- |
-| 🤖 **[AI Smart Recruitment System](https://github.com/elikantecharan/ai-smart-recruitment-system)** | Python, Scikit-Learn, TF-IDF, Pandas | [View Code](https://github.com/elikantecharan/ai-smart-recruitment-system) |
-| 🌤️ **[Weather Prediction LSTM](https://github.com/elikantecharan/weather-prediction-lstm)** | Python, Deep Learning, LSTM, Time-Series | [View Code](https://github.com/elikantecharan/weather-prediction-lstm) |
-| 📅 **[Calendar Event Management](https://github.com/elikantecharan/calendar-event-management-system)** | React.js, JavaScript, HTML5/CSS3 | [Live Web App](https://elikantecharan.github.io/calendar-event-management-system/) |
-| ⚡ **[Developer Portfolio Website](https://github.com/elikantecharan/portfolio)** | HTML5, CSS3, JavaScript, Canvas | [Live Website](https://elikantecharan.github.io/portfolio/) |
+## ðŸš€ About Me
+- ðŸŽ“ **Education**: B.Tech in **Computer Science & Engineering** from **JBIET (JB Institute of Engineering & Technology)**, Hyderabad.
+- ðŸ’» **Core Expertise**: Full Stack Web Development (React.js, Flask, Tailwind CSS) & Machine Learning / Deep Learning (TensorFlow, Keras LSTM, Scikit-learn).
+- ðŸ”¬ **Featured Research**: 113-Page Major B.Tech Thesis on *Weather Forecasting Using LSTM Neural Networks*.
+- ðŸ“… **GitHub Active Timeline**: Active contributor starting strictly from **November 23, 2025**.
 
 ---
 
-### 🛠️ Tech Stack & Skills
+## ðŸ“½ï¸ Portfolio Showcase & Repositories
 
-- **Languages**: `Python`, `Java`, `JavaScript (ES6+)`, `C`, `SQL`
-- **AI & ML**: `PyTorch`, `TensorFlow`, `Scikit-Learn`, `Pandas`, `NumPy`, `Matplotlib`
-- **Web & Backend**: `React.js`, `Node.js`, `HTML5`, `CSS3`, `REST APIs`
-- **Databases & Tools**: `MySQL`, `MongoDB`, `Firebase`, `Git`, `VS Code`, `Jupyter Notebook`, `Postman`
+| Project | Category | Live Demo | Repository |
+| :--- | :--- | :---: | :---: |
+| ðŸŽ¬ **Cinematic Portfolio** | Modern Web UI | [Live Website](https://elikantecharan.github.io/cinematic-portfolio/) | [Repo](https://github.com/elikantecharan/cinematic-portfolio) |
+| ðŸ”´ **Netflix-Themed Portfolio** | Interactive UI | [Live Website](https://elikantecharan.github.io/portfolio/) | [Repo](https://github.com/elikantecharan/portfolio) |
+| ðŸŒ¤ï¸ **Weather Forecasting LSTM** | Deep Learning / Flask | [Live Dashboard](https://elikantecharan.github.io/weather-prediction-lstm/) | [Repo](https://github.com/elikantecharan/weather-prediction-lstm) |
+| ðŸ“… **Calendar & Event System** | React.js / LocalStorage | [Live App](https://elikantecharan.github.io/calendar-event-management-system/) | [Repo](https://github.com/elikantecharan/calendar-event-management-system) |
+| ðŸ¤– **AI Candidate Ranker** | Python / TF-IDF NLP | N/A | [Repo](https://github.com/elikantecharan/ai-smart-recruitment-system) |
 
 ---
 
-### 📊 GitHub Activity & Stats
+## ðŸ› ï¸ Tech Stack & Arsenal
+`	ext
+Artificial Intelligence : Python, TensorFlow, Keras (LSTM), Scikit-Learn, Pandas, NumPy, NLP TF-IDF
+Frontend Development    : React.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Responsive Design
+Backend & APIs          : Flask Framework, RESTful APIs, Node.js, LocalStorage API
+Tools & Deployment      : Git, GitHub Pages, Vercel, VS Code, PowerShell
+`
 
-![Elikante Charan GitHub Stats](https://github-readme-stats.vercel.app/api?username=elikantecharan&show_icons=true&theme=dark&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=elikantecharan&layout=compact&theme=dark)
+---
+
+## ðŸ“« Connect With Me
+- ðŸ“§ **Email**: [charanelikante@gmail.com](mailto:charanelikante@gmail.com)
+- ðŸŒ **Cinematic Portfolio**: [elikantecharan.github.io/cinematic-portfolio/](https://elikantecharan.github.io/cinematic-portfolio/)
