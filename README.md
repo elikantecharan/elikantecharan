@@ -1,11 +1,11 @@
 # Elikante Charan
 
 Full Stack Developer & AI / Machine Learning Engineer  
-B.Tech in Computer Science & Engineering â€” JB Institute of Engineering & Technology (JBIET)
+B.Tech in Computer Science & Engineering — JB Institute of Engineering & Technology (JBIET)
 
 ---
 
-###  Live Portfolios
+### Live Portfolios
 - **Cinematic Portfolio**: [https://elikantecharan.github.io/cinematic-portfolio/](https://elikantecharan.github.io/cinematic-portfolio/)
 - **Developer Portfolio**: [https://elikantecharan.github.io/portfolio/](https://elikantecharan.github.io/portfolio/)
 
@@ -27,7 +27,7 @@ B.Tech in Computer Science & Engineering â€” JB Institute of Engineering & 
 
 ---
 
-### ï¸ Technical Skills
+### Technical Skills
 
 * **AI & Machine Learning**: Python, TensorFlow, Keras (LSTM), Scikit-Learn, Pandas, NumPy, TF-IDF NLP
 * **Full Stack Development**: React.js, JavaScript (ES6+), HTML5, CSS3, Flask, REST APIs
@@ -35,7 +35,7 @@ B.Tech in Computer Science & Engineering â€” JB Institute of Engineering & 
 
 ---
 
-### ¬ Contact
+### Contact
 
 * **Email**: [charanelikante@gmail.com](mailto:charanelikante@gmail.com)
 * **GitHub**: [https://github.com/elikantecharan](https://github.com/elikantecharan)
