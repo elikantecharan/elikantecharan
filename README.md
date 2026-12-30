@@ -18,7 +18,7 @@ B.Tech in Computer Science & Engineering — JB Institute of Engineering & Techn
   [Live Demo](https://elikantecharan.github.io/weather-prediction-lstm/) | [Repository](https://github.com/elikantecharan/weather-prediction-lstm)
 
 * **Calendar & Event Management System**  
-  React.js event scheduler with browser LocalStorage persistence and category filters.  
+  Event scheduler built with HTML5, CSS3, and Vanilla JavaScript (ES6+) with browser LocalStorage persistence.  
   [Live Demo](https://elikantecharan.github.io/calendar-event-management-system/) | [Repository](https://github.com/elikantecharan/calendar-event-management-system)
 
 * **AI Candidate Ranking System**  
@@ -37,5 +37,5 @@ B.Tech in Computer Science & Engineering — JB Institute of Engineering & Techn
 
 ### Contact
 
-* **Email**: [charanelikante@gmail.com](mailto:charanelikante@gmail.com)
+* **Email**: [elikantecharan@gmail.com](mailto:elikantecharan@gmail.com)
 * **GitHub**: [https://github.com/elikantecharan](https://github.com/elikantecharan)
