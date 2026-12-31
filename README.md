@@ -1,7 +1,7 @@
 # Elikante Charan
 
-Full Stack Developer & AI / Machine Learning Engineer  
-B.Tech in Computer Science & Engineering — JB Institute of Engineering & Technology (JBIET)
+AI & Machine Learning Engineer | Python & Web Developer  
+B.Tech in Artificial Intelligence & Machine Learning (AI & ML) — JB Institute of Engineering & Technology (JBIET)
 
 ---
 
@@ -30,7 +30,7 @@ B.Tech in Computer Science & Engineering — JB Institute of Engineering & Techn
 ### Technical Skills
 
 * **AI & Machine Learning**: Python, TensorFlow, Keras (LSTM), Scikit-Learn, Pandas, NumPy, TF-IDF NLP
-* **Full Stack Development**: React.js, JavaScript (ES6+), HTML5, CSS3, Flask, REST APIs
+* **Python & Web Development**: React.js, JavaScript (ES6+), HTML5, CSS3, Flask, REST APIs
 * **DevOps & Tools**: Git, GitHub Pages, VS Code
 
 ---
