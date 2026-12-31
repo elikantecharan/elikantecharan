@@ -13,6 +13,10 @@ B.Tech in Artificial Intelligence & Machine Learning (AI & ML) — JB Institute 
 
 ### Projects
 
+* **Credit Risk ML Pipeline**  
+  End-to-end loan default classifier on the UCI German Credit dataset (1,000 rows) using leak-free scikit-learn pipelines, 5-fold stratified CV (Random Forest CV ROC-AUC 0.787; Logistic Regression Recall 0.800), FastAPI, pytest, and GitHub Actions CI/CD.  
+  [Repository](https://github.com/elikantecharan/credit-risk-ml-pipeline)
+
 * **Weather Forecasting Using LSTM**  
   Deep learning weather prediction engine trained on climate time-series metrics.  
   [Live Demo](https://elikantecharan.github.io/weather-prediction-lstm/) | [Repository](https://github.com/elikantecharan/weather-prediction-lstm)
